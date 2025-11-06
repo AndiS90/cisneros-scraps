@@ -1,0 +1,6 @@
+.homehero{
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+    background-image: url(../images/homeherobg.jpg) center center/ cover no-repeat;
+}

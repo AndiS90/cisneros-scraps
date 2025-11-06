@@ -1,0 +1,52 @@
+section{
+    width: 100%;
+    display: flex;    
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    
+}
+section:before{
+    height: auto;
+    background: url(../images/blue-lace.jpg) center center / cover no-repeat;
+    content: " ";
+    inset: 0;
+    left: 0;
+    right: 0;
+    opacity: 1;
+    position: absolute;
+    z-index: 0;
+}
+section:after{
+    content: " ";
+    background-color: var(--colBlue);    
+    inset: 0;
+    opacity: .8;
+    position: absolute;
+    z-index: 1;
+}
+
+section ul {
+    width: var(--innerPageWidth);
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    z-index: 3;
+
+}
+
+section li {
+    font-size: 2em;
+    list-style: none;
+    text-align: center;
+
+}
+
+section ul li a {
+    color: var(--colIvory) !important;
+    margin-left: .5em;
+    margin-right: .5em;
+}
+
+/*End Header Styles*/
